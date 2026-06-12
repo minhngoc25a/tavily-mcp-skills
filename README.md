@@ -1,5 +1,7 @@
 # Tavily MCP Skills
 
+[![skills.sh](https://skills.sh/b/minhngoc25a/tavily-mcp-skills)](https://skills.sh/minhngoc25a/tavily-mcp-skills)
+
 Claude Code skills for using a local Tavily MCP server.
 
 This repo mirrors the Tavily CLI skills where the same capability is available through the local MCP tools:

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Tavily MCP",
+      "description": "Skills for using Tavily through a local MCP server.",
+      "skills": [
+        "tavily-search-mcp",
+        "tavily-extract-mcp",
+        "tavily-crawl-mcp",
+        "tavily-map-mcp"
+      ]
+    }
+  ]
+}
